@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+</head>
+<body>
+
+    <h1>My Name is Bhavya</h1>
+    <p>I am a B.Tech IT student.</p>
+    <p>I love learning technology and developing projects.</p>
+
+</body>
+</html>
